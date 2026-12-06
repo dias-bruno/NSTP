@@ -1,0 +1,66 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: 02-review-manuscript-track-changes.aux
+The style file: elsarticle-harv.bst
+Database file #1: mybibfile.bib
+Warning--entry type for "CommuteCA" isn't style-file defined
+--line 1353 of file mybibfile.bib
+Warning--I didn't find a database entry for "dossantos"
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Warning--missing institution in litman2024
+Warning--empty pages in martens2016a
+Warning--empty pages in martens2016
+Warning--can't use both author and editor fields in middleton2019
+Warning--empty chapter and pages in middleton2019
+Warning--can't use both author and editor fields in miller2005
+Warning--empty chapter and pages in miller2005
+Warning--empty journal in paez2009mobility
+Warning--missing institution in palm2023
+Warning--empty chapter and pages in pereira2023
+Warning--empty pages in pereira2023
+Warning--can't use both author and editor fields in pereira2021
+Warning--empty chapter and pages in pereira2021
+Warning--missing institution in soukhov2024a
+Warning--missing institution in statisticscanada2023
+You've used 107 entries,
+            2990 wiz_defined-function locations,
+            1384 strings with 30080 characters,
+and the built_in function-call counts, 71087 in all, are:
+= -- 5756
+> -- 2550
+< -- 66
++ -- 1016
+- -- 876
+* -- 7956
+:= -- 10330
+add.period$ -- 400
+call.type$ -- 107
+change.case$ -- 820
+chr.to.int$ -- 104
+cite$ -- 122
+duplicate$ -- 5277
+empty$ -- 5205
+format.name$ -- 1191
+if$ -- 13341
+int.to.chr$ -- 4
+int.to.str$ -- 1
+missing$ -- 1030
+newline$ -- 629
+num.names$ -- 428
+pop$ -- 1664
+preamble$ -- 1
+purify$ -- 720
+quote$ -- 0
+skip$ -- 1556
+stack$ -- 0
+substring$ -- 2939
+swap$ -- 3862
+text.length$ -- 5
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 918
+warning$ -- 15
+while$ -- 450
+width$ -- 0
+write$ -- 1748
+(There were 17 warnings)
