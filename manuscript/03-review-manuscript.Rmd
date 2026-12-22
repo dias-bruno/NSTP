@@ -27,7 +27,7 @@ address:
     city: London
     country: Canada
 abstract: |
-  The lack of standards for the equitable distribution of accessibility complicates efforts to address transport poverty. This study presents a model-based approach for selecting equity standards. This is done by exploring the relationship between objective accessibility and two employment-related variables for a sample of residents in the Greater Toronto and Hamilton Area, Canada. We use objective accessibility calculated for three modes of travel (active transportation, public transit, and private vehicles) and other individual-level variables to estimate ordinal models. Further, we use spatial filters as instrumental variables to account for potential endogeneity. We examine the association between objective accessibility and the perception of having too few jobs available within an ideal commuting time (a perceived accessibility indicator) and the reports of having declined jobs because of transportation constraints (an employment outcome indicator). The results indicate that higher transit accessibility is associated with more positive perceived accessibility. In contrast, higher active accessibility is associated with more negative responses among non-active travellers, while for active travellers the combined association is close to null and not statistically significant. Based on the results of these models, we identify public transit accessibility thresholds that reduce the likelihood of negative perceptions for transport-disadvantaged groups. We propose three thresholds that we classify as conservative, intermediate, and progressive. These thresholds are an example of a model-driven approach to support transportation planning in achieving more equitable outcomes, as well as for participatory processes to collectively define minimum or sufficient accessibility levels.
+  The lack of standards for the equitable distribution of accessibility complicates efforts to address transport poverty. This study presents a model-based approach for selecting equity standards. This is done by exploring the relationship between objective accessibility and two employment-related variables for a sample of residents in the Greater Toronto and Hamilton Area, Canada. We use objective accessibility calculated for three modes of travel (active transportation, public transit, and private vehicles) and other individual-level variables to estimate ordinal models. Further, we use spatial filters as instrumental variables to account for potential endogeneity. We examine the association between objective accessibility and the perception of having too few jobs available within an ideal commuting time (a perceived accessibility indicator) and the reports of having declined jobs because of transportation constraints (an employment outcome indicator). The results indicate that higher transit accessibility is associated with more positive perceived accessibility. In contrast, higher active accessibility is associated with more negative responses among non-active travellers, while for active travellers the association is not statistically significant. Based on the results of these models, we identify public transit accessibility thresholds that reduce the likelihood of negative perceptions for transport-disadvantaged groups. We propose three thresholds that we classify as conservative, intermediate, and progressive. These thresholds are an example of a model-driven approach to support transportation planning in achieving more equitable outcomes, as well as for participatory processes to collectively define minimum or sufficient accessibility levels.
     
 keywords: 
   - benchmark
@@ -264,14 +264,12 @@ model of Hansen [-@hansen1959]. This model considers the number of
 opportunities that a person can reach to be proportional to the sum of
 opportunities in each destination, discounted by the travel cost to
 reach that destination. However, objective accessibility by itself does not fully account for the
-individual characteristics of people, since the individual component is at most partially represented in this type of measures. The perceived accessibility, on
-the other hand, refers to the perception of people of how easily they
-can reach opportunities [@lättman2016; @pot2025; @mehdizadeh2025],
-resulting from not only the interaction of land-use and transport
-infrastructure [@geurs2004], but also from travel options (e.g., having
-a car or a transit pass), travel experiences, and individual
-characteristics and preferences. Often, perceived accessibility deviates
-from objective accessibility, with some research indicating that
+individual characteristics of people, since the individual component is at most only partially represented in this type of measures. The perceived accessibility, on
+the other hand, refers to how easily people think or believe they can reach opportunities [@lättman2016; @pot2025; @mehdizadeh2025], which may or not reflect the interaction of the land-use and transport
+infrastructure [@geurs2004] as they exist, but rather represents the awareness and subjective experience of the individual [for the perception of mode availability see @laveryDrivingOutChoices2013]. 
+
+Perceived accessibility, since it depends on the individual experience, can deviate 
+from objective accessibility, and some research indicates that
 objective accessibility might not be able to capture the multiple ways
 in which people experience a lack of access to opportunities [@zhu2025].
 Explanations for these differences are partially attributed to
@@ -285,7 +283,7 @@ safety, comfort, and even enjoyment of the trip [@handy2001evaluating;
 
 Another factor that might impact the relationship between objective and
 perceived accessibility is adaptive preference, in which political
-oppression, poverty, and adverse social conditions distort the
+oppression, poverty, and/or adverse social conditions distort the
 preferences of individuals living in deprived circumstances
 [@baber2007]. In this situation, someone with restricted financial
 resources living in an area with low (objective) accessibility might
@@ -316,11 +314,11 @@ transportation system has on perceived job accessibility and on
 employment outcomes. In addition, existing studies on perceived
 accessibility seem to have difficulties in creating standardized
 definitions and measurement tools, contributing to the somewhat limited
-knowledge on the topic [@negm2025]. In this context, connecting
-objective to perceived accessibility helps to capture non-spatial and
+knowledge on the topic [@negm2025]. In this context, studying the correlation between 
+objective and perceived accessibility can help to capture non-spatial and
 employment‑related barriers that are not visible in place‑based measures
 alone, since the objective accessibility might be perceived differently
-even between people living within that same neighbourhood. In this paper, we define sufficient levels of accessibility based on the relationship between objective accessibility (which represents the land-use, transportation, and temporal components), and people's perceived job accessibility and employment outcomes, while controlling for individual characteristics (that therefore represent the individual component of accessibility).
+even between people living within that same neighbourhood. In this paper, we define sufficient levels of accessibility based on the relationship between objective accessibility (which represents the land-use, transportation, and temporal components as defined by @geurs2004), and people's perceived job accessibility and employment outcomes, while controlling for individual characteristics (that therefore represent the individual component of accessibility).
 
 ## Job accessibility and employment outcomes
 
