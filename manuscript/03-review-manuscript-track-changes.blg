@@ -4,7 +4,7 @@ The top-level auxiliary file: 03-review-manuscript-track-changes.aux
 The style file: elsarticle-harv.bst
 Database file #1: mybibfile.bib
 Warning--entry type for "CommuteCA" isn't style-file defined
---line 1369 of file mybibfile.bib
+--line 1385 of file mybibfile.bib
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Warning--missing institution in litman2024
 Warning--empty pages in martens2016a
@@ -20,45 +20,45 @@ Warning--can't use both author and editor fields in pereira2021
 Warning--empty chapter and pages in pereira2021
 Warning--missing institution in soukhov2024a
 Warning--missing institution in statisticscanada2023
-You've used 106 entries,
+You've used 107 entries,
             2990 wiz_defined-function locations,
-            1378 strings with 29860 characters,
-and the built_in function-call counts, 70373 in all, are:
-= -- 5704
-> -- 2508
+            1385 strings with 30086 characters,
+and the built_in function-call counts, 71058 in all, are:
+= -- 5759
+> -- 2534
 < -- 66
-+ -- 999
-- -- 861
-* -- 7868
-:= -- 10222
-add.period$ -- 398
-call.type$ -- 106
-change.case$ -- 810
-chr.to.int$ -- 104
-cite$ -- 120
-duplicate$ -- 5228
-empty$ -- 5163
-format.name$ -- 1173
-if$ -- 13215
++ -- 1009
+- -- 870
+* -- 7946
+:= -- 10321
+add.period$ -- 402
+call.type$ -- 107
+change.case$ -- 818
+chr.to.int$ -- 105
+cite$ -- 121
+duplicate$ -- 5279
+empty$ -- 5212
+format.name$ -- 1185
+if$ -- 13341
 int.to.chr$ -- 3
 int.to.str$ -- 1
-missing$ -- 1020
-newline$ -- 625
-num.names$ -- 424
-pop$ -- 1640
+missing$ -- 1030
+newline$ -- 631
+num.names$ -- 428
+pop$ -- 1656
 preamble$ -- 1
-purify$ -- 711
+purify$ -- 718
 quote$ -- 0
-skip$ -- 1545
+skip$ -- 1559
 stack$ -- 0
-substring$ -- 2921
-swap$ -- 3827
+substring$ -- 2951
+swap$ -- 3865
 text.length$ -- 5
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 909
+type$ -- 918
 warning$ -- 14
-while$ -- 446
+while$ -- 451
 width$ -- 0
-write$ -- 1736
+write$ -- 1752
 (There were 15 warnings)

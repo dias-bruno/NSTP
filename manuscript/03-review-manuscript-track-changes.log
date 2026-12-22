@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.14)  21 DEC 2026 19:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.14)  22 DEC 2026 16:05
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -689,33 +689,33 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 [1
 
 {/home/dossanb/.TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/home/dossanb/.TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/home/dossanb/.TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] [2] [3] [4] [5]
-<figures/2-submission/location_map_v2.png, id=430, 611.6451pt x 597.432pt>
+<figures/2-submission/location_map_v2.png, id=438, 611.6451pt x 597.432pt>
 File: figures/2-submission/location_map_v2.png Graphic file (type png)
 <use figures/2-submission/location_map_v2.png>
-Package pdftex.def Info: figures/2-submission/location_map_v2.png  used on input line 640.
+Package pdftex.def Info: figures/2-submission/location_map_v2.png  used on input line 657.
 (pdftex.def)             Requested size: 234.0pt x 228.55801pt.
  [6] [7
 pdfTeX warning (ext4): destination with the same identifier (name{figure.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.750 
+l.756 
        <./figures/2-submission/location_map_v2.png>] [8
 pdfTeX warning (ext4): destination with the same identifier (name{table.1}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.813 W
-       e calculated the multimodal spatial availability \(V_i^m\) using]
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 826.
+l.829 
+      ]
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 843.
  (/home/dossanb/.TinyTeX/texmf-dist/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-<figures/2-submission/DAG_v2.png, id=506, 557.4426pt x 279.2031pt>
+<figures/2-submission/DAG_v2.png, id=514, 557.4426pt x 279.2031pt>
 File: figures/2-submission/DAG_v2.png Graphic file (type png)
 <use figures/2-submission/DAG_v2.png>
-Package pdftex.def Info: figures/2-submission/DAG_v2.png  used on input line 905.
+Package pdftex.def Info: figures/2-submission/DAG_v2.png  used on input line 922.
 (pdftex.def)             Requested size: 468.0pt x 234.40544pt.
 
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 905--905
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 922--922
 [][][]
  []
 
@@ -723,25 +723,25 @@ Overfull \hbox (6.79999pt too wide) in paragraph at lines 905--905
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.962 
+l.973 
        <./figures/2-submission/DAG_v2.png>] [11
 pdfTeX warning (ext4): destination with the same identifier (name{table.2}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1062 
+l.1065 
        ] [12
 pdfTeX warning (ext4): destination with the same identifier (name{table.3}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1130 
+l.1141 
        ] [13] [14]
-<figures/2-submission/SA_pp_3modes_v2_clipped.jpg, id=627, 1202.99437pt x 813.0375pt>
+<figures/2-submission/SA_pp_3modes_v2_clipped.jpg, id=634, 1202.99437pt x 813.0375pt>
 File: figures/2-submission/SA_pp_3modes_v2_clipped.jpg Graphic file (type jpg)
 <use figures/2-submission/SA_pp_3modes_v2_clipped.jpg>
-Package pdftex.def Info: figures/2-submission/SA_pp_3modes_v2_clipped.jpg  used on input line 1321.
+Package pdftex.def Info: figures/2-submission/SA_pp_3modes_v2_clipped.jpg  used on input line 1338.
 (pdftex.def)             Requested size: 468.0pt x 316.28937pt.
 
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 1321--1321
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 1338--1338
 [][][]
  []
 
@@ -749,12 +749,12 @@ Overfull \hbox (6.79999pt too wide) in paragraph at lines 1321--1321
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1341 
+l.1348 
         <./figures/2-submission/SA_pp_3modes_v2_clipped.jpg>]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 1443.
+(Font)              <9> on input line 1460.
 
-Overfull \hbox (11.9727pt too wide) in paragraph at lines 1389--1448
+Overfull \hbox (11.9727pt too wide) in paragraph at lines 1406--1465
 [] 
  []
 
@@ -762,15 +762,15 @@ Overfull \hbox (11.9727pt too wide) in paragraph at lines 1389--1448
 pdfTeX warning (ext4): destination with the same identifier (name{table.4}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1495 
+l.1512 
        ]
-<figures/2-submission/AME_active_fig.jpg, id=650, 2370.8575pt x 1422.31375pt>
+<figures/2-submission/AME_active_fig.jpg, id=657, 2370.8575pt x 1422.31375pt>
 File: figures/2-submission/AME_active_fig.jpg Graphic file (type jpg)
 <use figures/2-submission/AME_active_fig.jpg>
-Package pdftex.def Info: figures/2-submission/AME_active_fig.jpg  used on input line 1498.
+Package pdftex.def Info: figures/2-submission/AME_active_fig.jpg  used on input line 1515.
 (pdftex.def)             Requested size: 468.0pt x 280.74655pt.
 
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 1498--1498
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 1515--1515
 [][][]
  []
 
@@ -778,15 +778,15 @@ Overfull \hbox (6.79999pt too wide) in paragraph at lines 1498--1498
 pdfTeX warning (ext4): destination with the same identifier (name{figure.4}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1565 
+l.1543 
         <./figures/2-submission/AME_active_fig.jpg>]
-<figures/2-submission/accessibility-threshold-v2.jpg, id=660, 2132.96875pt x 1065.9825pt>
+<figures/2-submission/accessibility-threshold-v2.jpg, id=668, 2132.96875pt x 1065.9825pt>
 File: figures/2-submission/accessibility-threshold-v2.jpg Graphic file (type jpg)
 <use figures/2-submission/accessibility-threshold-v2.jpg>
-Package pdftex.def Info: figures/2-submission/accessibility-threshold-v2.jpg  used on input line 1610.
+Package pdftex.def Info: figures/2-submission/accessibility-threshold-v2.jpg  used on input line 1627.
 (pdftex.def)             Requested size: 468.0pt x 233.88252pt.
 
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 1610--1610
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 1627--1627
 [][][]
  []
 
@@ -794,20 +794,20 @@ Overfull \hbox (6.79999pt too wide) in paragraph at lines 1610--1610
 pdfTeX warning (ext4): destination with the same identifier (name{table.5}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1625 
-       ] [20
+l.1628 \end{figure}
+                   ] [20
 pdfTeX warning (ext4): destination with the same identifier (name{figure.5}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1679 
+l.1676 
         <./figures/2-submission/accessibility-threshold-v2.jpg>]
-<figures/2-submission/accessibility_gap.jpg, id=671, 483.63084pt x 227.50597pt>
+<figures/2-submission/accessibility_gap.jpg, id=679, 483.63084pt x 227.50597pt>
 File: figures/2-submission/accessibility_gap.jpg Graphic file (type jpg)
 <use figures/2-submission/accessibility_gap.jpg>
-Package pdftex.def Info: figures/2-submission/accessibility_gap.jpg  used on input line 1742.
+Package pdftex.def Info: figures/2-submission/accessibility_gap.jpg  used on input line 1759.
 (pdftex.def)             Requested size: 468.0pt x 220.15285pt.
 
-Overfull \hbox (6.79999pt too wide) in paragraph at lines 1742--1742
+Overfull \hbox (6.79999pt too wide) in paragraph at lines 1759--1759
 [][][]
  []
 
@@ -815,9 +815,9 @@ Overfull \hbox (6.79999pt too wide) in paragraph at lines 1742--1742
 pdfTeX warning (ext4): destination with the same identifier (name{figure.6}) has been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1806 
+l.1815 
         <./figures/2-submission/accessibility_gap.jpg>] [23] [24] [25] [26]
-Overfull \hbox (11.9727pt too wide) in paragraph at lines 2194--2237
+Overfull \hbox (11.9727pt too wide) in paragraph at lines 2211--2254
  [][] 
  []
 
@@ -862,21 +862,21 @@ Underfull \hbox (badness 3838) in paragraph at lines 175--180
  []
 
 [30]
-Underfull \hbox (badness 1005) in paragraph at lines 261--266
+Underfull \hbox (badness 1005) in paragraph at lines 267--272
 []\T1/lmr/m/n/8 Luz, G., Por-tu-gal, L.d.S., 2022.  Un-der-stand-ing transport-related so-cial ex-clu-sion through the lens of ca-pa-bil-i-ties
  []
 
 
-Underfull \hbox (badness 1609) in paragraph at lines 307--312
+Underfull \hbox (badness 1609) in paragraph at lines 313--318
 []\T1/lmr/m/n/8 Miller, E.J., 2018.  Ac-ces-si-bil-ity: mea-sure-ment and ap-pli-ca-tion in trans-porta-tion plan-ning.  Trans-port Re-views
  []
 
 [31] [32]
-Underfull \hbox (badness 1009) in paragraph at lines 517--522
+Underfull \hbox (badness 1009) in paragraph at lines 523--528
 []\T1/lmr/m/n/8 te Bröm-mel-stroet, M., Cur-tis, C., Lars-son, A., Mi-lakis, D., 2016.  Strengths and weak-nesses of ac-ces-si-bil-ity in-
  []
 
-) [33] (./03-review-manuscript-track-changes.aux)
+[33]) [34] (./03-review-manuscript-track-changes.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-12-02>
@@ -885,18 +885,18 @@ Package rerunfilecheck Info: File `03-review-manuscript-track-changes.out' has n
 (rerunfilecheck)             Checksum: 105F637F1BC3C6754C92FE0A5D315947;5594.
  ) 
 Here is how much of TeX's memory you used:
- 15981 strings out of 468869
- 250851 string characters out of 5451981
- 749301 words of memory out of 5000000
- 44793 multiletter control sequences out of 15000+600000
+ 15986 strings out of 468869
+ 250995 string characters out of 5451981
+ 768365 words of memory out of 5000000
+ 44796 multiletter control sequences out of 15000+600000
  695658 words of font info for 88 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 72i,13n,79p,842b,767s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,13n,79p,842b,815s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/amsfonts/latxfont/lasy6.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmex10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi5.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr12.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr6.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr7.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr8.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr9.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmri10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmri7.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmri8.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmri9.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy6.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></home/dossanb/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt8.pfb>
-Output written on 03-review-manuscript-track-changes.pdf (33 pages, 3250222 bytes).
+Output written on 03-review-manuscript-track-changes.pdf (34 pages, 3253756 bytes).
 PDF statistics:
- 1177 PDF objects out of 1200 (max. 8388607)
- 1076 compressed objects within 11 object streams
- 191 named destinations out of 1000 (max. 500000)
+ 1193 PDF objects out of 1200 (max. 8388607)
+ 1091 compressed objects within 11 object streams
+ 193 named destinations out of 1000 (max. 500000)
  231 words of extra memory for PDF output out of 10000 (max. 10000000)
 
