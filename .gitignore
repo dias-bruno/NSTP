@@ -13,5 +13,8 @@
 .DS_Store
 .quarto
 /manuscript/manuscript_cache/
+/manuscript/figures/reviewed_manuscript/
+/manuscript/figures/reviewed_manuscript.zip
 /manuscript/01-review-manuscript_cache/
+/manuscript/02-review-manuscript_cache/
 /manuscript/manuscript_files/

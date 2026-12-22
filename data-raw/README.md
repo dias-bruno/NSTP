@@ -1,0 +1,2 @@
+*Correction note (December 2026)*. In an earlier version of the analysis (OLD-VERSION-WITH-ERROR-04-linking-calculated-to-perceived-accessibility.Rmd), the household income variable was recoded without the category '$120,000 to $150,000'. 
+Respondents in this category were treated as missing and excluded, which reduced the sample by around 15%. The corrected analysis (04-linking-calculated-to-perceived-accessibility-v2.Rmd) includes this category. We maintained both files for transparency.

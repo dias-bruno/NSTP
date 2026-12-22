@@ -2,3 +2,13 @@ latexdiff --add-to-config "PICTUREENV=(?:tabular|tabularx|longtable|xtabular)" -
 
 
 pdflatex 01-review-manuscript-track-changes.tex
+
+
+++++++++++++++++++++++++++++++++++++++++++
+
+latexdiff --add-to-config "PICTUREENV=(?:tabular|tabularx|longtable|xtabular)" --exclude-textcmd=cite --exclude-textcmd=citep --exclude-textcmd=citet --exclude-textcmd=parencite --exclude-textcmd=textcite --exclude-textcmd=autocite 01-review-manuscript.tex 02-review-manuscript.tex > 02-review-manuscript-track-changes.tex
+
+
+latexmk -pdf 03-review-manuscript-track-changes.tex
+
+
